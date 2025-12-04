@@ -40,6 +40,7 @@ from qiskit.circuit.library import (
 from qiskit.converters import circuit_to_dag, dag_to_circuit
 
 from ffsim import gates, protocols, states, trotter
+from ffsim.qiskit import SimulateTrotterDoubleFactorizedSpinlessJW
 from ffsim.qiskit.gates import (
     DiagCoulombEvolutionJW,
     DiagCoulombEvolutionSpinlessJW,
@@ -216,6 +217,19 @@ def _evolve_state_vector_spinless(
             )
         vec = gates.apply_orbital_rotation(
             vec, op.orbital_rotation, norb=norb, nelec=nelec, copy=False
+        )
+        return states.StateVector(vec=vec, norb=norb, nelec=nelec)
+
+    if isinstance(op, SimulateTrotterDoubleFactorizedSpinlessJW):
+        vec = trotter.simulate_trotter_double_factorized(
+            vec,
+            op.hamiltonian,
+            op.time,
+            norb=norb,
+            nelec=nelec,
+            n_steps=op.n_steps,
+            order=op.order,
+            copy=False,
         )
         return states.StateVector(vec=vec, norb=norb, nelec=nelec)
 

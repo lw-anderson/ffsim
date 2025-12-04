@@ -17,6 +17,7 @@ from ffsim.qiskit.gates.diag_coulomb import (
 from ffsim.qiskit.gates.diag_coulomb_trotter import SimulateTrotterDiagCoulombSplitOpJW
 from ffsim.qiskit.gates.double_factorized_trotter import (
     SimulateTrotterDoubleFactorizedJW,
+    SimulateTrotterDoubleFactorizedSpinlessJW,
 )
 from ffsim.qiskit.gates.givens_ansatz import (
     GivensAnsatzOpJW,
@@ -59,6 +60,7 @@ __all__ = [
     "PrepareSlaterDeterminantSpinlessJW",
     "SimulateTrotterDiagCoulombSplitOpJW",
     "SimulateTrotterDoubleFactorizedJW",
+    "SimulateTrotterDoubleFactorizedSpinlessJW",
     "UCJOpSpinBalancedJW",
     "UCJOpSpinUnbalancedJW",
     "UCJOpSpinlessJW",

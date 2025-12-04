@@ -29,6 +29,7 @@ from ffsim.gates import (
 from ffsim.hamiltonians import (
     DiagonalCoulombHamiltonian,
     DoubleFactorizedHamiltonian,
+    DoubleFactorizedHamiltonianSpinless,
     MolecularHamiltonian,
     MolecularHamiltonianSpinless,
     SingleFactorizedHamiltonian,
@@ -106,6 +107,7 @@ __all__ = [
     "BitstringType",
     "DiagonalCoulombHamiltonian",
     "DoubleFactorizedHamiltonian",
+    "DoubleFactorizedHamiltonianSpinless",
     "FermionAction",
     "FermionOperator",
     "GivensAnsatzOp",

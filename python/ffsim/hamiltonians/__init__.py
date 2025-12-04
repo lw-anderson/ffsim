@@ -11,7 +11,9 @@
 """Classes for representing Hamiltonians."""
 
 from ffsim.hamiltonians.diagonal_coulomb_hamiltonian import DiagonalCoulombHamiltonian
-from ffsim.hamiltonians.double_factorized_hamiltonian import DoubleFactorizedHamiltonian
+from ffsim.hamiltonians.double_factorized_hamiltonian import (DoubleFactorizedHamiltonian,
+                                                              DoubleFactorizedHamiltonianSpinless,
+                                                              )
 from ffsim.hamiltonians.molecular_hamiltonian import (
     MolecularHamiltonian,
     MolecularHamiltonianSpinless,
@@ -21,6 +23,7 @@ from ffsim.hamiltonians.single_factorized_hamiltonian import SingleFactorizedHam
 __all__ = [
     "DiagonalCoulombHamiltonian",
     "DoubleFactorizedHamiltonian",
+    "DoubleFactorizedHamiltonianSpinless",
     "MolecularHamiltonian",
     "MolecularHamiltonianSpinless",
     "SingleFactorizedHamiltonian",
